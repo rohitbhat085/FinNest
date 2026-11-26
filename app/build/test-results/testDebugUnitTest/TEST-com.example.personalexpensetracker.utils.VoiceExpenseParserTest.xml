@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-11-20T17:15:47.164Z" hostname="ROHIT" time="0.037">
+  <properties/>
+  <testcase name="tc05_requestedSentence_petrolUpi" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.007"/>
+  <testcase name="tc02_requestedSentence_travelling" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.002"/>
+  <testcase name="tc07_requestedSentence_shopping" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.003"/>
+  <testcase name="tc10_voiceRelevantFieldsDetected" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.002"/>
+  <testcase name="tc05_voiceAmountMissing" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.002"/>
+  <testcase name="tc06_voiceEmptyTranscript" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.001"/>
+  <testcase name="tc08_voiceScaledAmount" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.002"/>
+  <testcase name="tc01_requestedSentence_lunch" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.003"/>
+  <testcase name="tc01_voiceLunchUpiToday" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.004"/>
+  <testcase name="tc02_voiceTaxiYesterdayCardTime" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.001"/>
+  <testcase name="tc04_requestedSentence_mobileRecharge" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.002"/>
+  <testcase name="tc03_requestedSentence_book" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.001"/>
+  <testcase name="tc06_requestedSentence_tea" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.001"/>
+  <testcase name="tc04_voiceRechargePhonePe" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.001"/>
+  <testcase name="tc09_voiceExplicitDate" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.001"/>
+  <testcase name="tc07_voiceCategoryMissing" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.002"/>
+  <testcase name="tc03_voiceBooksWithoutPaymentMode" classname="com.example.personalexpensetracker.utils.VoiceExpenseParserTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="smart_alerts_title">Smart Spending Alerts</string>
+    <string name="smart_alerts_subtitle">Based on your actual expenses and budgets.</string>
+    <string name="smart_alerts_status_on">Smart Alerts are on</string>
+    <string name="smart_alerts_status_off">Smart Alerts are off</string>
+    <string name="smart_alerts_active_types">%1$d alert types active</string>
+    <string name="smart_alerts_last_alert">Last alert: %1$s</string>
+    <string name="smart_alerts_never">No alerts yet</string>
+    <string name="smart_alerts_monthly_usage">Monthly budget used: %1$s of %2$s</string>
+    <string name="smart_alerts_daily_spending">Spent today: %1$s</string>
+
+    <string name="smart_alerts_master">Enable Smart Alerts</string>
+    <string name="smart_alerts_master_subtitle">Allow FinNest to notify you about spending activity.</string>
+
+    <string name="smart_alerts_types_title">Alert types</string>
+    <string name="smart_alerts_monthly">Monthly budget alerts</string>
+    <string name="smart_alerts_category">Category budget alerts</string>
+    <string name="smart_alerts_daily">Daily spending alerts</string>
+    <string name="smart_alerts_unusual">Unusual spending alerts</string>
+    <string name="smart_alerts_increase">Category spending increase</string>
+    <string name="smart_alerts_recurring">Recurring payment reminders</string>
+    <string name="smart_alerts_recurring_unavailable">Unavailable until recurring payments are added</string>
+
+    <string name="smart_alerts_thresholds_title">Thresholds</string>
+    <string name="smart_alerts_monthly_thresholds">Monthly budget warning levels</string>
+    <string name="smart_alerts_threshold_50" formatted="false">50% informational</string>
+    <string name="smart_alerts_threshold_75" formatted="false">75% warning</string>
+    <string name="smart_alerts_threshold_80" formatted="false">80% important</string>
+    <string name="smart_alerts_threshold_90" formatted="false">90% critical</string>
+    <string name="smart_alerts_threshold_100" formatted="false">100% limit reached</string>
+    <string name="smart_alerts_daily_limit">Daily spending limit (₹)</string>
+    <string name="smart_alerts_unusual_multiplier">Unusual spending multiplier (× average)</string>
+    <string name="smart_alerts_increase_percent" formatted="false">Category increase threshold (%)</string>
+    <string name="smart_alerts_invalid_number">Enter a valid number</string>
+    <string name="smart_alerts_saved">Alert preferences saved</string>
+
+    <string name="smart_alerts_sound">Notification sound</string>
+    <string name="smart_alerts_vibration">Vibration</string>
+    <string name="smart_alerts_summary_time">Daily check time</string>
+    <string name="smart_alerts_summary_time_format">%1$02d:%2$02d</string>
+
+    <string name="smart_alerts_category_budgets">Category budgets</string>
+    <string name="smart_alerts_set_budget">Set</string>
+    <string name="smart_alerts_category_budget_format">%1$s: %2$s</string>
+    <string name="smart_alerts_category_not_set">%1$s: not set</string>
+    <string name="smart_alerts_category_dialog_title">%1$s monthly budget</string>
+    <string name="smart_alerts_category_dialog_message">Set a separate monthly budget for %1$s. This does not change your overall monthly budget.</string>
+
+    <string name="smart_alerts_recent_title">Recent alerts</string>
+    <string name="smart_alerts_empty">You\'re all caught up! FinNest will notify you when something needs your attention.</string>
+    <string name="smart_alerts_alert_date">%1$s</string>
+
+    <string name="smart_alerts_permission_title">Notifications are turned off</string>
+    <string name="smart_alerts_permission_message">FinNest needs notification permission to send Smart Alerts. The rest of the app keeps working normally.</string>
+    <string name="smart_alerts_open_notification_settings">Open notification settings</string>
+    <string name="smart_alerts_permission_denied">Notifications are disabled. You can enable them in Android settings.</string>
+
+    <string name="smart_alert_monthly_used">You have used %1$d%% of your monthly budget. %2$s remaining.</string>
+    <string name="smart_alert_monthly_remaining">Warning! Only %1$s remains in your monthly budget.</string>
+    <string name="smart_alert_monthly_reached">You have reached your monthly budget limit.</string>
+    <string name="smart_alert_monthly_exceeded">Your monthly budget has been exceeded by %1$s.</string>
+    <string name="smart_alert_category_used">You have used 80%% of your %1$s budget. %2$s remaining.</string>
+    <string name="smart_alert_category_reached">You have reached your %1$s budget limit.</string>
+    <string name="smart_alert_category_exceeded">You exceeded your %1$s budget by %2$s.</string>
+    <string name="smart_alert_daily_used">You have used %1$d%% of your daily spending limit. %2$s remaining.</string>
+    <string name="smart_alert_daily_exceeded">You have exceeded today\'s spending limit by %1$s.</string>
+    <string name="smart_alert_unusual">Unusual spending detected! Today\'s spending is %1$s times higher than your recent daily average.</string>
+    <string name="smart_alert_category_increase">Your %1$s spending is %2$d%% higher than the comparable period last month (first %3$d days of %4$s).</string>
+
+    <string name="content_smart_alerts">Open Smart Spending Alerts</string>
+</resources>

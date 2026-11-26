@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="4dp">
+
+    <TextView
+        android:id="@+id/tvMandatoryBudgetWelcome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:text="@string/mandatory_budget_welcome"
+        android:textAppearance="@style/TextAppearance.PersonalExpenseTracker.Body"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvMandatoryBudgetSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="@string/mandatory_budget_subtitle"
+        android:textAppearance="@style/TextAppearance.PersonalExpenseTracker.Body" />
+
+    <TextView
+        android:id="@+id/tvMandatoryBudgetPeriod"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="18dp"
+        android:textAppearance="@style/TextAppearance.PersonalExpenseTracker.Caption" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="@string/mandatory_budget_label"
+        android:textAppearance="@style/TextAppearance.PersonalExpenseTracker.SectionTitle" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="32dp"
+            android:layout_height="56dp"
+            android:gravity="center"
+            android:text="@string/rupee_symbol"
+            android:textColor="@color/accent"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilMandatoryBudgetAmount"
+            style="@style/Widget.PersonalExpenseTracker.TextInputLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/mandatory_budget_hint"
+            app:boxBackgroundColor="@color/dialog_input">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etMandatoryBudgetAmount"
+                style="@style/Widget.PersonalExpenseTracker.TextInputEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:maxLength="12"
+                android:singleLine="true" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+
+</LinearLayout>

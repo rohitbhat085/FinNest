@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.personalexpensetracker.utils.QrContentParserTest" tests="27" skipped="0" failures="0" errors="0" timestamp="2026-11-20T17:15:47.119Z" hostname="ROHIT" time="0.043">
+  <properties/>
+  <testcase name="tc12_upcAProductIdentifier" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.006"/>
+  <testcase name="tc07b_plainTextCurrencyFormats" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.011"/>
+  <testcase name="tc09b_ambiguousAmountsAreNotSelected" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.002"/>
+  <testcase name="tc02_upiWithoutAmountLeavesAmountEmpty" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.002"/>
+  <testcase name="tc05_jsonAmount" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.004"/>
+  <testcase name="tc06_urlAmountParameter" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc01b_centralizedAmountParserPreservesDecimals" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc17_multipleCodesWithDifferentAmountsStayAmbiguous" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc15_gs1VariableMeasurePrice" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc11_ean8ProductIdentifier" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc04b_emvCoWithoutAmountIsPartial" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc15c_gsinWithoutPriceHasNoAmount" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc04_emvCoTransactionAmount" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc17b_multipleCodesWithOneAmountChooseThatAmount" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc13_upcEProductIdentifier" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="amountParserRejectsInvalidValues" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc14_code128Payload" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc05b_jsonIgnoresNonAmountFields" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc01_standardUpiWithAmount" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc10_ean13ProductIdentifier" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc09_finalTotalIsPrioritized" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc07_plainTextGrandTotal" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc06b_urlWithoutPaymentParameter" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc15b_gs1ForeignCurrencyIsNotInr" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc08_phoneAndInvoiceAreNotAmounts" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <testcase name="tc03_upiMerchantAndNote" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.0"/>
+  <testcase name="tc03b_upiAlternateAmountKey" classname="com.example.personalexpensetracker.utils.QrContentParserTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

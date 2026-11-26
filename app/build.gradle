@@ -1,0 +1,116 @@
+import groovy.json.JsonSlurper
+
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+}
+
+def authProperties = new Properties()
+def authFile = rootProject.file('auth.properties')
+if (authFile.exists()) {
+    authFile.withInputStream { authProperties.load(it) }
+}
+
+def authValue = { String key -> authProperties.getProperty(key, '').trim() }
+def escapeBuildConfig = { String value ->
+    value.replace('\\', '\\\\').replace('"', '\\"')
+}
+def buildConfigLiteral = { String value ->
+    '"' + escapeBuildConfig(value) + '"'
+}
+
+def jsonGoogleWebClientId = ''
+def googleServicesFile = file('google-services.json')
+if (googleServicesFile.exists()) {
+    try {
+        def googleServices = new JsonSlurper().parse(googleServicesFile)
+        def androidClient = googleServices.client?.find { client ->
+            client.client_info?.android_client_info?.package_name ==
+                    'com.example.personalexpensetracker'
+        }
+        def webClient = androidClient?.oauth_client?.find { it.client_type == 3 }
+        if (webClient?.client_id) {
+            jsonGoogleWebClientId = webClient.client_id
+        }
+        def hasAndroidOAuthClient = androidClient?.oauth_client?.any {
+            it.client_type == 1
+        }
+        if (!hasAndroidOAuthClient) {
+            logger.warn("google-services.json has no Android OAuth client " +
+                    "(client_type 1). Google Sign-In will fail until the APK " +
+                    "SHA-1/SHA-256 fingerprints are registered in Firebase and " +
+                    "the JSON is downloaded again.")
+        }
+    } catch (Exception e) {
+        logger.warn("Could not read the Google Web OAuth client from " +
+                "google-services.json: ${e.message}")
+    }
+}
+
+def googleWebClientId = authValue('google.webClientId') ?: jsonGoogleWebClientId
+
+android {
+    namespace 'com.example.personalexpensetracker'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.example.personalexpensetracker"
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        buildConfigField "String", "AUTH_GOOGLE_WEB_CLIENT_ID", buildConfigLiteral(googleWebClientId)
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+}
+
+dependencies {
+    def camerax_version = "1.7.0"
+
+    implementation platform('com.google.firebase:firebase-bom:35.2.0')
+    implementation 'androidx.activity:activity:1.13.0'
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    implementation 'androidx.core:core:1.18.0'
+    implementation 'androidx.work:work-runtime:2.10.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.2'
+    implementation 'androidx.recyclerview:recyclerview:1.2.1'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'com.google.android.material:material:1.14.0'
+    implementation 'com.google.firebase:firebase-analytics'
+    implementation 'androidx.credentials:credentials:1.6.0'
+    implementation 'androidx.credentials:credentials-play-services-auth:1.6.0'
+    implementation 'com.google.android.libraries.identity.googleid:googleid:1.2.1'
+
+    implementation 'com.google.firebase:firebase-auth'
+
+    implementation "androidx.camera:camera-core:$camerax_version"
+    implementation "androidx.camera:camera-camera2:$camerax_version"
+    implementation "androidx.camera:camera-lifecycle:$camerax_version"
+    implementation "androidx.camera:camera-view:$camerax_version"
+    implementation "androidx.camera:camera-mlkit-vision:$camerax_version"
+    implementation 'com.google.mlkit:barcode-scanning:17.3.0'
+
+    testImplementation 'junit:junit:4.13.2'
+}

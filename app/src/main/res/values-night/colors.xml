@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MissingDefaultResource">
+    <color name="background">#0B1424</color>
+    <color name="background_alt">#0E192B</color>
+    <color name="surface">#111D30</color>
+    <color name="surface_elevated">#152238</color>
+    <color name="glass_surface">#D11C2C43</color>
+    <color name="glass_surface_elevated">#B3263850</color>
+    <color name="glass_input">#CC17263B</color>
+    <color name="glass_border">#26FFFFFF</color>
+    <color name="dialog_surface">#FF1A2A42</color>
+    <color name="dialog_surface_elevated">#FF263850</color>
+    <color name="dialog_input">#FF17263B</color>
+    <color name="glass_border_strong">#33FFFFFF</color>
+    <color name="glass_cyan_border">#5900D9E8</color>
+    <color name="glass_selected">#3300D9E8</color>
+    <color name="surface_glass">@color/glass_surface</color>
+    <color name="input_background">@color/glass_input</color>
+    <color name="outline">@color/glass_border_strong</color>
+    <color name="outline_soft">@color/glass_border</color>
+    <color name="divider">#1FFFFFFF</color>
+    <color name="background_glow">#2600D9E8</color>
+    <color name="background_glow_alt">#1F11CBE0</color>
+
+    <color name="accent">#00D9E8</color>
+    <color name="date_picker_button_text">#38D9E8</color>
+    <color name="accent_strong">#11CBE0</color>
+    <color name="accent_soft">#3300D9E8</color>
+    <color name="accent_faint">#1F00D9E8</color>
+    <color name="accent_glow">#4D00D9E8</color>
+    <color name="accent_disabled">#4D66758B</color>
+    <color name="cyan_surface">#123746</color>
+    <color name="teal">#20BFD0</color>
+    <color name="on_accent">#07131F</color>
+    <color name="finnest_cyan">#00D9E8</color>
+    <color name="finnest_teal">#20BFD0</color>
+    <color name="finnest_navy">#0B1424</color>
+    <color name="finnest_navy_alt">#0E192B</color>
+    <color name="finnest_mint">#A7F3D0</color>
+
+    <color name="text_primary">#F5F7FC</color>
+    <color name="text_secondary">#A8B5C9</color>
+    <color name="text_muted">#74849D</color>
+    <color name="text_disabled">#66758B</color>
+
+    <color name="success">#35C98A</color>
+    <color name="success_soft">#2635C98A</color>
+    <color name="danger">#F06A75</color>
+    <color name="danger_soft">#26F06A75</color>
+    <color name="warning">#F4B84B</color>
+    <color name="warning_soft">#26F4B84B</color>
+
+    <color name="nav_background">#D90E192B</color>
+    <color name="nav_active_indicator">@color/glass_selected</color>
+
+    <color name="category_food">#00D9E8</color>
+    <color name="category_travel">#11CBE0</color>
+    <color name="category_books">#20BFD0</color>
+    <color name="category_recharge">#4FA3B8</color>
+    <color name="category_other">#74849D</color>
+
+    <color name="chart_coral">#FF6B6B</color>
+    <color name="chart_sky_blue">#4DABF7</color>
+    <color name="chart_purple">#A78BFA</color>
+    <color name="chart_amber">#FFB547</color>
+    <color name="chart_mint">#45D6A0</color>
+    <color name="chart_pink">#F472B6</color>
+
+    <color name="fin_bg">@color/background</color>
+    <color name="fin_bg_secondary">@color/glass_surface</color>
+    <color name="fin_card">@color/glass_surface</color>
+    <color name="fin_card_elevated">@color/glass_surface_elevated</color>
+    <color name="fin_orange">@color/accent</color>
+    <color name="fin_orange_highlight">@color/accent</color>
+    <color name="fin_text_primary">@color/text_primary</color>
+    <color name="fin_text_secondary">@color/text_secondary</color>
+    <color name="fin_text_muted">@color/text_muted</color>
+    <color name="fin_divider">@color/divider</color>
+    <color name="fin_success">@color/success</color>
+    <color name="fin_warning">@color/warning</color>
+    <color name="fin_error">@color/danger</color>
+
+    <color name="time_picker_dialog_background">#172B33</color>
+    <color name="time_picker_clock_background">#203640</color>
+    <color name="time_picker_header_background">#101820</color>
+    <color name="time_picker_secondary_text">#B8C7D1</color>
+    <color name="time_picker_selected">#14B8A6</color>
+    <color name="time_picker_button_text">#38D9E8</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

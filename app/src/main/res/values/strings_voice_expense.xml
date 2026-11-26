@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_entry_title">Add by voice</string>
+    <string name="voice_entry_subtitle">Say an expense, then review the details</string>
+    <string name="content_voice_expense">Add expense by voice</string>
+    <string name="voice_prompt">Speak your expense details</string>
+    <string name="voice_status_listening">Listening...</string>
+    <string name="voice_status_filled">Voice details added. Review and tap Save Expense.</string>
+    <string name="voice_status_no_speech">No speech detected. Please speak clearly and try again.</string>
+    <string name="voice_status_empty">Nothing was recognized. Please enter the expense manually.</string>
+    <string name="voice_status_amount_missing">Amount was not understood. Add it manually, then review.</string>
+    <string name="voice_status_category_missing">Category was not understood. Choose one, then review.</string>
+    <string name="voice_status_payment_missing">Payment mode was not understood. Choose one, then review.</string>
+    <string name="voice_status_unavailable">Speech recognition is currently unavailable on this device.</string>
+    <string name="voice_status_permission_denied">Microphone permission is required to use voice expense entry.</string>
+    <string name="voice_status_cancelled">Voice entry cancelled.</string>
+    <string name="voice_permission_title">Microphone permission</string>
+    <string name="voice_permission_message">FinNest needs microphone access to understand the expense you say.</string>
+    <string name="voice_permission_continue">Continue</string>
+    <string name="voice_error_no_match">No speech detected. Please speak clearly and try again.</string>
+    <string name="voice_error_network">Speech recognition requires a working network connection. Please check your internet.</string>
+    <string name="voice_error_audio">Microphone audio was not captured. Please check your microphone and try again.</string>
+    <string name="voice_error_permission">Microphone permission is required to use voice expense entry.</string>
+    <string name="voice_error_busy">Speech recognition is busy. Please try again.</string>
+    <string name="voice_error_service">Speech recognition is currently unavailable on this device.</string>
+    <string name="voice_error_unknown">Voice expense entry failed. Please try again.</string>
+</resources>

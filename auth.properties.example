@@ -1,0 +1,20 @@
+# FinNest provider configuration template.
+#
+# Copy this file to auth.properties, fill in public client identifiers only,
+# then rebuild the app. auth.properties is ignored by Git.
+#
+# Firebase configuration is NOT stored here. This app uses the standard
+# app/google-services.json file processed by the Google Services Gradle plugin.
+#
+# Never put private secrets in this file. An Android APK is inspectable, so
+# every value in this file must be safe to publish.
+
+# Optional override for the Google Web OAuth client ID.
+#
+# Preferred setup: enable Google in Firebase Authentication, add the Android
+# package/SHA-1, then re-download app/google-services.json. The build extracts
+# the Web OAuth client from that file and this field can remain blank.
+#
+# Manual fallback: use the OAuth 2.0 Client ID of type "Web application" from
+# Google Cloud Console here. This must NOT be the Android OAuth client ID.
+google.webClientId=

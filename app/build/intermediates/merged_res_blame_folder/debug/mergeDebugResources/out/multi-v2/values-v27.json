@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.personalexpensetracker.app-mergeDebugResources-68:/values-v27/values-v27.xml",
+            "map": [
+                {
+                    "source": "D:\\Android L3\\app\\src\\main\\res\\values-v27\\themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "239"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "28698098100",
+    "project_id": "finnest-5f377",
+    "storage_bucket": "finnest-5f377.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28698098100:android:8707067c3af4673e0bdae1",
+        "android_client_info": {
+          "package_name": "com.example.personalexpensetracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "28698098100-nn7m4rcrapvjuruskuk4u7bmjshhg8il.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFEHmnFfzbF0B0fFXrNgMu3KiQZTfx2qc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "28698098100-nn7m4rcrapvjuruskuk4u7bmjshhg8il.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

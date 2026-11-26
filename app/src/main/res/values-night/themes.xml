@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.PersonalExpenseTracker.TimePickerDialog"
+        parent="Theme.Material3.DayNight.Dialog.Alert">
+        <item name="android:windowBackground">@color/time_picker_dialog_background</item>
+        <item name="android:colorBackground">@color/time_picker_dialog_background</item>
+        <item name="colorSurface">@color/time_picker_dialog_background</item>
+        <item name="colorOnSurface">@color/white</item>
+
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/time_picker_secondary_text</item>
+        <item name="android:textColorPrimaryInverse">@color/white</item>
+        <item name="android:textColorSecondaryInverse">@color/time_picker_secondary_text</item>
+
+        <item name="android:colorControlNormal">@color/time_picker_secondary_text</item>
+        <item name="colorControlNormal">@color/time_picker_secondary_text</item>
+        <item name="android:colorControlActivated">@color/time_picker_selected</item>
+        <item name="colorControlActivated">@color/time_picker_selected</item>
+
+        <item name="android:timePickerStyle">@style/Widget.PersonalExpenseTracker.TimePicker</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.PersonalExpenseTracker.TimePicker.Button</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.PersonalExpenseTracker.TimePicker.Button</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.PersonalExpenseTracker.TimePicker.Button</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.PersonalExpenseTracker.TimePicker.Button</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.PersonalExpenseTracker.TimePicker.Button</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/Widget.PersonalExpenseTracker.TimePicker.Button</item>
+    </style>
+
+    <style name="Widget.PersonalExpenseTracker.TimePicker" parent="@android:style/Widget.Material.TimePicker">
+        <item name="android:timePickerMode">clock</item>
+        <item name="android:headerBackground">@color/time_picker_header_background</item>
+        <item name="android:numbersTextColor">@color/white</item>
+        <item name="android:numbersInnerTextColor">@color/white</item>
+        <item name="android:numbersSelectorColor">@color/time_picker_selected</item>
+        <item name="android:numbersBackgroundColor">@color/time_picker_clock_background</item>
+        <item name="android:amPmTextColor">@color/time_picker_secondary_text</item>
+        <item name="android:amPmBackgroundColor">@color/time_picker_header_background</item>
+    </style>
+
+    <style name="Widget.PersonalExpenseTracker.TimePicker.Button" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/time_picker_button_text</item>
+        <item name="iconTint">@color/time_picker_button_text</item>
+    </style>
+
+</resources>

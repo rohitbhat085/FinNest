@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_radius">22dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="card_stroke">1dp</dimen>
+    <dimen name="input_radius">16dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+</resources>

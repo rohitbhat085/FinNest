@@ -1,0 +1,426 @@
+[
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_arrow_drop_down.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_arrow_drop_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\color_nav_item_color.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\color\\nav_item_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_activity_analytics.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\activity_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_travel.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_travel.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_screen.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_summary.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_receipt.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_receipt.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_food.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_food.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_insights.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_insights.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_spinner_popup.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_spinner_popup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_chevron_left.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_chevron_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_target.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_target.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_clock.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_clock.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_fin_day_cell.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_fin_day_cell.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_dialog_mandatory_budget.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\dialog_mandatory_budget.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_books.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_books.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_finnest_foreground.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_finnest_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_fragment_add_expense.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\fragment_add_expense.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\color_input_stroke_color.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\color\\input_stroke_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_activity_smart_alerts.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\activity_smart_alerts.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\menu_menu_bottom_nav.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\menu\\menu_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_fin_pill.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_fin_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_finnest_monochrome.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_finnest_monochrome.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_moon.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_moon.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_item_spinner_dropdown.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\item_spinner_dropdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_recharge.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_recharge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_pill.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_dialog_set_budget.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\dialog_set_budget.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_warning.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_analytics.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_analytics.xml"
+    },
+    {
+        "merged": "com.example.personalexpensetracker.app-debug-70:/layout_fragment_add_expense.xml.flat",
+        "source": "com.example.personalexpensetracker.app-main-72:/layout/fragment_add_expense.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_activity_no_spend_challenge.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\activity_no_spend_challenge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_spinner.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_spinner.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_finnest_logo_mark.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\finnest_logo_mark.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_item_challenge_history.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\item_challenge_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_activity_barcode_scanner.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\activity_barcode_scanner.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_challenge.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_challenge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_sun.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_sun.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_cash.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_cash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_dialog_create_challenge.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\dialog_create_challenge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_dialog_link_social_account.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\dialog_link_social_account.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_item_badge.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\item_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_flash.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_flash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_item_expense.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\item_expense.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_fragment_monthly_summary.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\fragment_monthly_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_fin_dot.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_fin_dot.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_toggle_segment.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_toggle_segment.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_google_g.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_google_g.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_wallet.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_wallet.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_fragment_expense_list.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\fragment_expense_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_warning_card.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_warning_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\color_toggle_text_color.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\color\\toggle_text_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_item_challenge_day.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\item_challenge_day.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_fin_icon_circle.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_fin_icon_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_item_category_summary.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\item_category_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\color_segment_text_color.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\color\\segment_text_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_date_picker_dialog.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_date_picker_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_activity_signup.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_fin_glow.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_fin_glow.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_savings.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_savings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_star.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_trend_down.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_trend_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_card.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_filter.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_filter.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_barcode_scan.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_barcode_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_other.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_other.xml"
+    },
+    {
+        "merged": "com.example.personalexpensetracker.app-debug-70:/drawable_ic_mic.xml.flat",
+        "source": "com.example.personalexpensetracker.app-main-72:/drawable/ic_mic.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\color_segment_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\color\\segment_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_item_smart_alert.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\item_smart_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_trophy.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_trophy.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_upi.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_upi.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\color_date_picker_text_color.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\color\\date_picker_text_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_finnest_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_finnest_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_item_spinner.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\item_spinner.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_empty.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_empty.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_bg_icon_circle.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\bg_icon_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_trend_up.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_trend_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\layout_item_category_breakdown.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\layout\\item_category_breakdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-debug-70:\\drawable_ic_flame.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\9.6.0\\com.example.personalexpensetracker.app-main-72:\\drawable\\ic_flame.xml"
+    }
+]

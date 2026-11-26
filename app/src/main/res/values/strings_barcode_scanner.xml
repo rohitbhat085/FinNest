@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scan_receipt">Scan Receipt</string>
+    <string name="scan_receipt_subtitle">Scan a barcode or QR code to fill expense details.</string>
+    <string name="scan_title_barcode">Scan Barcode / QR</string>
+    <string name="scan_barcode_hint">Point the camera at a barcode or QR code.</string>
+    <string name="scan_barcode_detected">%1$s detected</string>
+    <string name="scan_barcode_added">Barcode captured. Add any missing details before saving.</string>
+    <string name="scan_barcode_amount_added">Expense details found. Review before saving.</string>
+    <string name="scan_barcode_note">Barcode (%1$s): %2$s</string>
+    <string name="scan_unsupported">Unsupported code. Try another barcode or QR code.</string>
+    <string name="scan_no_code_retry">No code detected. Hold the code steady inside the frame and try again.</string>
+    <string name="scan_result_confirmed">Expense details found. Review before saving.</string>
+    <string name="scan_result_partial">Code captured. Enter the amount and review before saving.</string>
+    <string name="scan_result_ambiguous">Several amounts found. Choose the correct one before saving.</string>
+    <string name="scan_result_unsupported">This code was read but its contents are not supported. Enter the details manually.</string>
+    <string name="scan_multiple_codes">Several codes were detected. Review the options before saving.</string>
+    <string name="scan_foreign_currency">This code uses %1$s. FinNest records amounts in INR, so enter the INR amount manually.</string>
+    <string name="scan_choose_amount">Choose the amount to use</string>
+    <string name="scan_manual_amount">Enter manually</string>
+    <string name="scan_amount_missing">Amount not available in this QR code. Please enter the amount manually.</string>
+    <string name="scan_replace_amount_title">Replace amount?</string>
+    <string name="scan_replace_amount_message">The scanned amount is %1$s. Replace the amount already entered?</string>
+    <string name="scan_use_scanned">Use scanned amount</string>
+    <string name="scan_keep_existing">Keep current amount</string>
+    <string name="scan_camera_permission_title">Camera access needed</string>
+    <string name="scan_camera_permission_message">FinNest needs camera access to scan barcodes and QR codes.</string>
+    <string name="scan_camera_denied_title">Camera unavailable</string>
+    <string name="scan_camera_denied_message">Camera access is disabled. Enable it in Android settings, or return to Add Expense and enter the details manually.</string>
+    <string name="scan_open_settings">Open settings</string>
+    <string name="scan_continue_without_camera">Enter manually</string>
+    <string name="scan_camera_error">Could not open the camera on this device.</string>
+    <string name="scan_flash_unavailable">Flashlight is not available on this camera.</string>
+    <string name="content_scan_receipt">Scan barcode or QR code</string>
+    <string name="content_flash">Flashlight</string>
+    <string name="content_close_scanner">Close scanner</string>
+</resources>

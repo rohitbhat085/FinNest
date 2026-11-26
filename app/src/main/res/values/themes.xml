@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.PersonalExpenseTracker.Base" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryContainer">@color/glass_surface_elevated</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+        <item name="colorSecondary">@color/teal</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/cyan_surface</item>
+        <item name="colorOnSecondaryContainer">@color/accent</item>
+        <item name="colorTertiary">@color/accent</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/glass_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/glass_input</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/glass_border_strong</item>
+        <item name="colorOutlineVariant">@color/glass_border</item>
+        <item name="colorError">@color/danger</item>
+        <item name="colorOnError">@color/background</item>
+        <item name="colorSurfaceContainerHighest">@color/glass_surface_elevated</item>
+        <item name="colorSurfaceContainerHigh">@color/glass_surface_elevated</item>
+        <item name="colorSurfaceContainer">@color/glass_surface</item>
+        <item name="colorSurfaceContainerLow">@color/glass_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/background</item>
+
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/light_system_bars</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:datePickerDialogTheme">@style/Theme.PersonalExpenseTracker.DatePickerDialog</item>
+        <item name="android:timePickerDialogTheme">@style/Theme.PersonalExpenseTracker.TimePickerDialog</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+        <item name="alertDialogTheme">@style/ThemeOverlay.PersonalExpenseTracker.Dialog.Alert</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.PersonalExpenseTracker.Dialog</item>
+        <item name="bottomNavigationStyle">@style/Widget.PersonalExpenseTracker.BottomNavigationView</item>
+    </style>
+
+    <style name="Theme.PersonalExpenseTracker" parent="Theme.PersonalExpenseTracker.Base" />
+
+    <style name="Theme.PersonalExpenseTracker.DatePickerDialog" parent="Theme.Material3.DayNight.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_date_picker_dialog</item>
+        <item name="android:colorBackground">@color/dialog_surface</item>
+        <item name="colorSurface">@color/dialog_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorControlActivated">@color/accent</item>
+        <item name="android:colorControlActivated">@color/accent</item>
+        <item name="colorControlNormal">@color/text_secondary</item>
+        <item name="android:colorControlNormal">@color/text_secondary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:datePickerStyle">@style/Widget.PersonalExpenseTracker.DatePicker</item>
+        <item name="android:calendarViewStyle">@style/Widget.PersonalExpenseTracker.CalendarView</item>
+    </style>
+
+    <style name="Theme.PersonalExpenseTracker.TimePickerDialog" parent="ThemeOverlay.PersonalExpenseTracker.Dialog.Alert" />
+
+    <style name="ThemeOverlay.PersonalExpenseTracker.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorSurface">@color/dialog_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/dialog_input</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/glass_border_strong</item>
+        <item name="colorSurfaceContainerLowest">@color/dialog_surface</item>
+        <item name="colorSurfaceContainerLow">@color/dialog_surface</item>
+        <item name="colorSurfaceContainer">@color/dialog_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/dialog_surface_elevated</item>
+        <item name="colorSurfaceContainerHighest">@color/dialog_surface_elevated</item>
+    </style>
+
+    <style name="ThemeOverlay.PersonalExpenseTracker.Dialog.Alert" parent="ThemeOverlay.Material3.Dialog.Alert">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorSurface">@color/dialog_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/dialog_input</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/glass_border_strong</item>
+        <item name="colorSurfaceContainerLowest">@color/dialog_surface</item>
+        <item name="colorSurfaceContainerLow">@color/dialog_surface</item>
+        <item name="colorSurfaceContainer">@color/dialog_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/dialog_surface_elevated</item>
+        <item name="colorSurfaceContainerHighest">@color/dialog_surface_elevated</item>
+    </style>
+
+    <style name="Widget.PersonalExpenseTracker.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/nav_background</item>
+        <item name="itemIconTint">@color/nav_item_color</item>
+        <item name="itemTextColor">@color/nav_item_color</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.PersonalExpenseTracker.NavLabel</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.PersonalExpenseTracker.NavLabel</item>
+        <item name="itemRippleColor">@color/accent_soft</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+</resources>
